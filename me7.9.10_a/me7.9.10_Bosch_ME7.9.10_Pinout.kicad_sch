@@ -1,0 +1,3569 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2c5a9f69-cc62-4184-aa02-5ab7e8ae63e7")
+	(paper "A3")
+	(lib_symbols
+		(symbol "284617-1:284617-1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J1"
+				(at 12.7 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "284617-1"
+				(at 12.7 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "2846171"
+				(at 21.59 -94.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "http://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=284617&DocType=Customer+Drawing&DocLang=Japanese"
+				(at 21.59 -194.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "Automotive Connectors 154 POS PIN & TAB HDR ASY"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "33.7"
+				(at 21.59 -394.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "TE Connectivity"
+				(at 21.59 -494.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "284617-1"
+				(at 21.59 -594.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" "571-284617-1"
+				(at 21.59 -694.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/284617-1?qs=WBj8811fzwG1qfnWETQY%2Fg%3D%3D"
+				(at 21.59 -794.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Part Number" "284617-1"
+				(at 21.59 -894.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/284617-1/te-connectivity?utm_currency=USD&region=europe"
+				(at 21.59 -994.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "284617-1_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 100.32 -195.58)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "LAMBDA_DN_HEAT_A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "INJ3_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "CANISTER_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "INJ2_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 0)
+					(length 5.08)
+					(name "DUMP_VALVE_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 0)
+					(length 5.08)
+					(name "CNG_INJ_NU_A6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 0)
+					(length 5.08)
+					(name "CNG_INJ_NU_A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -17.78 0)
+					(length 5.08)
+					(name "CNG_INJ_NU_A8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -20.32 0)
+					(length 5.08)
+					(name "MAP_IAT_5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 0)
+					(length 5.08)
+					(name "THROTTLE_5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -25.4 0)
+					(length 5.08)
+					(name "TIMING_5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -27.94 0)
+					(length 5.08)
+					(name "TIMING_SIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 0)
+					(length 5.08)
+					(name "THROTTLE_GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -33.02 0)
+					(length 5.08)
+					(name "OIL_TEMP_GND_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -35.56 0)
+					(length 5.08)
+					(name "ALT_D_PLUS_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -38.1 0)
+					(length 5.08)
+					(name "LAMBDA_DN_HEAT_A16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -40.64 0)
+					(length 5.08)
+					(name "INJ1_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -43.18 0)
+					(length 5.08)
+					(name "WASTEGATE_CTRL_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -45.72 0)
+					(length 5.08)
+					(name "INJ4_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -48.26 0)
+					(length 5.08)
+					(name "CNG_INJ_NU_A20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -50.8 0)
+					(length 5.08)
+					(name "MAP_SIG_A21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -53.34 0)
+					(length 5.08)
+					(name "TPS2_SIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -55.88 0)
+					(length 5.08)
+					(name "NC_A23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -58.42 0)
+					(length 5.08)
+					(name "IAT_SIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -60.96 0)
+					(length 5.08)
+					(name "MAP_SIG_A25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -63.5 0)
+					(length 5.08)
+					(name "NC_A26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -66.04 0)
+					(length 5.08)
+					(name "OIL_LEVEL_SW_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -68.58 0)
+					(length 5.08)
+					(name "TIMING_GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -71.12 0)
+					(length 5.08)
+					(name "CLT_GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -73.66 0)
+					(length 5.08)
+					(name "EGT_GND_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -76.2 0)
+					(length 5.08)
+					(name "IGN1_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -78.74 0)
+					(length 5.08)
+					(name "CNG_TEMP_SIG_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -81.28 0)
+					(length 5.08)
+					(name "EGT_SIG_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -83.82 0)
+					(length 5.08)
+					(name "OIL_TEMP_SIG_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -86.36 0)
+					(length 5.08)
+					(name "OIL_PRESS_SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -88.9 0)
+					(length 5.08)
+					(name "KNOCK_GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -91.44 0)
+					(length 5.08)
+					(name "CRANK_SIG_MINUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -93.98 0)
+					(length 5.08)
+					(name "CRANK_SIG_PLUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -96.52 0)
+					(length 5.08)
+					(name "NC_A39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -99.06 0)
+					(length 5.08)
+					(name "NC_A40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -101.6 0)
+					(length 5.08)
+					(name "NC_A41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -104.14 0)
+					(length 5.08)
+					(name "TPS1_SIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -106.68 0)
+					(length 5.08)
+					(name "CLT_SIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -109.22 0)
+					(length 5.08)
+					(name "MAP_IAT_GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -111.76 0)
+					(length 5.08)
+					(name "NC_A45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -114.3 0)
+					(length 5.08)
+					(name "IGN3_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -116.84 0)
+					(length 5.08)
+					(name "IGN4_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -119.38 0)
+					(length 5.08)
+					(name "IGN2_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -121.92 0)
+					(length 5.08)
+					(name "THROTTLE_MOTOR_PLUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -124.46 0)
+					(length 5.08)
+					(name "THROTTLE_MOTOR_MINUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -127 0)
+					(length 5.08)
+					(name "KNOCK_SIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -129.54 0)
+					(length 5.08)
+					(name "LAMBDA_UP_GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -132.08 0)
+					(length 5.08)
+					(name "LAMBDA_DN_GND_A53"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A53"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 0)
+					(length 5.08)
+					(name "LAMBDA_DN_GND_A54"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A54"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -137.16 0)
+					(length 5.08)
+					(name "LAMBDA_UP_SIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A55"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -139.7 0)
+					(length 5.08)
+					(name "NC_A56"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A56"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -142.24 0)
+					(length 5.08)
+					(name "ALT_F_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A57"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -144.78 0)
+					(length 5.08)
+					(name "CNG_PRESS_SIG_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A58"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -147.32 0)
+					(length 5.08)
+					(name "OIL_COND_SIG_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A59"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -149.86 0)
+					(length 5.08)
+					(name "NC_A60"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A60"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -152.4 0)
+					(length 5.08)
+					(name "ENGINE_GND_B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -154.94 0)
+					(length 5.08)
+					(name "ENGINE_GND_B2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -157.48 0)
+					(length 5.08)
+					(name "BATT_12V_F17_B3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -160.02 0)
+					(length 5.08)
+					(name "ENGINE_GND_B4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -162.56 0)
+					(length 5.08)
+					(name "BATT_12V_F17_B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -165.1 0)
+					(length 5.08)
+					(name "BATT_12V_F16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -167.64 0)
+					(length 5.08)
+					(name "PRESS_SENS_GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -170.18 0)
+					(length 5.08)
+					(name "START_RELAY_LSD_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -172.72 0)
+					(length 5.08)
+					(name "NC_B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -175.26 0)
+					(length 5.08)
+					(name "NC_B10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -177.8 0)
+					(length 5.08)
+					(name "AC_COMP_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -180.34 0)
+					(length 5.08)
+					(name "FAN_SPEED2_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -182.88 0)
+					(length 5.08)
+					(name "FAN_SPEED1_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -185.42 0)
+					(length 5.08)
+					(name "FAN_SPEED3_PWM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -187.96 0)
+					(length 5.08)
+					(name "B15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -190.5 0)
+					(length 5.08)
+					(name "B16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -193.04 0)
+					(length 5.08)
+					(name "B17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 0 180)
+					(length 5.08)
+					(name "B18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -2.54 180)
+					(length 5.08)
+					(name "WASTEGATE_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -5.08 180)
+					(length 5.08)
+					(name "B20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -7.62 180)
+					(length 5.08)
+					(name "B21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -10.16 180)
+					(length 5.08)
+					(name "B22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -12.7 180)
+					(length 5.08)
+					(name "B23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -15.24 180)
+					(length 5.08)
+					(name "B24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -17.78 180)
+					(length 5.08)
+					(name "B25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -20.32 180)
+					(length 5.08)
+					(name "B26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -22.86 180)
+					(length 5.08)
+					(name "PEDAL2_5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -25.4 180)
+					(length 5.08)
+					(name "PRESS_SENS_5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -27.94 180)
+					(length 5.08)
+					(name "PEDAL2_GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -30.48 180)
+					(length 5.08)
+					(name "PEDAL1_GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -33.02 180)
+					(length 5.08)
+					(name "START_RELAY_HSD_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -35.56 180)
+					(length 5.08)
+					(name "NC_B32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -38.1 180)
+					(length 5.08)
+					(name "ALT_L_D_PLUS_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -40.64 180)
+					(length 5.08)
+					(name "NC_B34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -43.18 180)
+					(length 5.08)
+					(name "NC_B35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -45.72 180)
+					(length 5.08)
+					(name "NC_B36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -48.26 180)
+					(length 5.08)
+					(name "NC_B37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -50.8 180)
+					(length 5.08)
+					(name "NC_B38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -53.34 180)
+					(length 5.08)
+					(name "NC_B39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -55.88 180)
+					(length 5.08)
+					(name "NC_B40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -58.42 180)
+					(length 5.08)
+					(name "NC_B41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -60.96 180)
+					(length 5.08)
+					(name "NC_B42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -63.5 180)
+					(length 5.08)
+					(name "NC_B43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -66.04 180)
+					(length 5.08)
+					(name "NC_B44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -68.58 180)
+					(length 5.08)
+					(name "NC_B45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -71.12 180)
+					(length 5.08)
+					(name "NC_B46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -73.66 180)
+					(length 5.08)
+					(name "NC_B47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -76.2 180)
+					(length 5.08)
+					(name "NC_B48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -78.74 180)
+					(length 5.08)
+					(name "PEDAL1_5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -81.28 180)
+					(length 5.08)
+					(name "NC_B50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -83.82 180)
+					(length 5.08)
+					(name "NC_B51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -86.36 180)
+					(length 5.08)
+					(name "NC_B52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -88.9 180)
+					(length 5.08)
+					(name "CAN_GND_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B53"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -91.44 180)
+					(length 5.08)
+					(name "CNG_SELECTOR_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B54"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -93.98 180)
+					(length 5.08)
+					(name "PEDAL2_SIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B55"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -96.52 180)
+					(length 5.08)
+					(name "NC_B56"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B56"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -99.06 180)
+					(length 5.08)
+					(name "PRESS_SENS_SIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B57"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -101.6 180)
+					(length 5.08)
+					(name "NC_B58"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B58"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -104.14 180)
+					(length 5.08)
+					(name "G_FORCE_SIG_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B59"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -106.68 180)
+					(length 5.08)
+					(name "VEH_SPEED_SIG_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B60"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -109.22 180)
+					(length 5.08)
+					(name "CRUISE_RESUME"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B61"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -111.76 180)
+					(length 5.08)
+					(name "NC_B62"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B62"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -114.3 180)
+					(length 5.08)
+					(name "CLUTCH_SW_SIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B63"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -116.84 180)
+					(length 5.08)
+					(name "AC_ENABLE_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B64"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -119.38 180)
+					(length 5.08)
+					(name "NC_B65"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B65"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -121.92 180)
+					(length 5.08)
+					(name "CAN_L_TRANSIT_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B66"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -124.46 180)
+					(length 5.08)
+					(name "CAN_H_TRANSIT_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B67"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -127 180)
+					(length 5.08)
+					(name "FUEL_PUMP_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B68"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -129.54 180)
+					(length 5.08)
+					(name "BATT_12V_F18_B69"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B69"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -132.08 180)
+					(length 5.08)
+					(name "BATT_12V_F18_B70"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B70"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -134.62 180)
+					(length 5.08)
+					(name "MIL_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B71"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -137.16 180)
+					(length 5.08)
+					(name "MAIN_RELAY_CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B72"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -139.7 180)
+					(length 5.08)
+					(name "NC_B73"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B73"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -142.24 180)
+					(length 5.08)
+					(name "CNG_SHUTOFF_CTRL_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B74"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -144.78 180)
+					(length 5.08)
+					(name "CNG_TANK_VALVE_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B75"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -147.32 180)
+					(length 5.08)
+					(name "KEY_ACCESSORY_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B76"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -149.86 180)
+					(length 5.08)
+					(name "CNG_TANK_PRESS_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B77"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -152.4 180)
+					(length 5.08)
+					(name "NC_B78"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B78"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -154.94 180)
+					(length 5.08)
+					(name "PEDAL1_SIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B79"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -157.48 180)
+					(length 5.08)
+					(name "CLUTCH_POT_SIG_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B80"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -160.02 180)
+					(length 5.08)
+					(name "NC_B81"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B81"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -162.56 180)
+					(length 5.08)
+					(name "BRAKE_SW_SIG_B82"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B82"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -165.1 180)
+					(length 5.08)
+					(name "NC_B83"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B83"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -167.64 180)
+					(length 5.08)
+					(name "CRUISE_PLUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B84"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -170.18 180)
+					(length 5.08)
+					(name "CRUISE_ON_OFF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B85"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -172.72 180)
+					(length 5.08)
+					(name "CRUISE_MINUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B86"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -175.26 180)
+					(length 5.08)
+					(name "BRAKE_SW_SIG_B87"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B87"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -177.8 180)
+					(length 5.08)
+					(name "CAN_L"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B88"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -180.34 180)
+					(length 5.08)
+					(name "CAN_H"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B89"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -182.88 180)
+					(length 5.08)
+					(name "FIAT_CODE_W_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B90"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -185.42 180)
+					(length 5.08)
+					(name "K_LINE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B91"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -187.96 180)
+					(length 5.08)
+					(name "NC_B92"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B92"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -190.5 180)
+					(length 5.08)
+					(name "NC_B93"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B93"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 105.4 -193.04 180)
+					(length 5.08)
+					(name "ENGINE_RPM_SIG_NU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B94"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "284617-1:284617-1")
+		(at 185.42 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "18a65191-0da5-4502-8753-01dc1b8b3815")
+		(property "Reference" "J1"
+			(at 198.12 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "284617-1"
+			(at 198.12 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "2846171"
+			(at 207.01 141.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "http://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=284617&DocType=Customer+Drawing&DocLang=Japanese"
+			(at 207.01 241.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Automotive Connectors 154 POS PIN & TAB HDR ASY"
+			(at 185.42 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "33.7"
+			(at 207.01 441.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "TE Connectivity"
+			(at 207.01 541.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "284617-1"
+			(at 207.01 641.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "571-284617-1"
+			(at 207.01 741.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/284617-1?qs=WBj8811fzwG1qfnWETQY%2Fg%3D%3D"
+			(at 207.01 841.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "284617-1"
+			(at 207.01 941.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/284617-1/te-connectivity?utm_currency=USD&region=europe"
+			(at 207.01 1041.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "B25"
+			(uuid "f9da24b7-1ca1-4742-8f7c-160dbd3cf42a")
+		)
+		(pin "B54"
+			(uuid "dffd5d4c-1562-4159-a445-3b1bed061490")
+		)
+		(pin "B58"
+			(uuid "4501b373-cc46-426f-b8e1-90b5114735c9")
+		)
+		(pin "B47"
+			(uuid "9e645c10-205a-4a87-b1cd-23939ac86d05")
+		)
+		(pin "B16"
+			(uuid "2cdacb7d-6aa4-4bf1-8d6c-feea57b89fc7")
+		)
+		(pin "B27"
+			(uuid "29f8cc76-361f-403a-b1ee-ac39bb5c0745")
+		)
+		(pin "B69"
+			(uuid "34180d9a-c3dc-4c19-9f18-1dfe3c8c1e5c")
+		)
+		(pin "B33"
+			(uuid "74c1b940-f17c-4d1a-b215-26effcde0e02")
+		)
+		(pin "B29"
+			(uuid "e6384327-215b-4493-8157-2bfb90db9a29")
+		)
+		(pin "B37"
+			(uuid "0a106dca-bca0-4208-92aa-ce2c3c000579")
+		)
+		(pin "B42"
+			(uuid "bffc09ac-94af-4a70-ac56-0fa7cb5a81be")
+		)
+		(pin "B50"
+			(uuid "1fb3d941-3ba2-43fa-b321-0932ba9d95e9")
+		)
+		(pin "B21"
+			(uuid "50548a70-1fea-406f-a292-758f968bf31b")
+		)
+		(pin "B23"
+			(uuid "c30c65fa-0f03-4f6e-8fa7-11c098577c15")
+		)
+		(pin "B56"
+			(uuid "d0c17fe3-982b-489a-b794-91a9bbdf3104")
+		)
+		(pin "B17"
+			(uuid "a4065c0b-dee1-407c-9889-b33b49053f7e")
+		)
+		(pin "B19"
+			(uuid "a1cedb31-096c-47ac-9881-86cdfa1f2c49")
+		)
+		(pin "B31"
+			(uuid "e79796ae-6f4a-4902-8305-79c1e3d0e5dd")
+		)
+		(pin "B44"
+			(uuid "8aafc804-9830-4ac4-a13a-20af7190fee3")
+		)
+		(pin "B52"
+			(uuid "abcd77a1-75fe-4965-90c0-ddee601914e4")
+		)
+		(pin "B46"
+			(uuid "0a2561bb-b741-4b67-8d14-e8f451a2ba32")
+		)
+		(pin "B36"
+			(uuid "18568d86-f52f-44a3-9d2a-8b4e54d953b4")
+		)
+		(pin "B48"
+			(uuid "7bc1d483-1696-4ca1-a0e3-094dc158a9be")
+		)
+		(pin "B26"
+			(uuid "8d292bde-850a-4b9f-a61b-89f1796e459c")
+		)
+		(pin "B30"
+			(uuid "ec440758-b4c1-4d94-97b5-7cd4ee43aed8")
+		)
+		(pin "B34"
+			(uuid "f8269666-5b75-420a-bfb8-c85de71f9f11")
+		)
+		(pin "B39"
+			(uuid "47d3de94-49d5-4dc8-a3fc-ff88b378c4d3")
+		)
+		(pin "B49"
+			(uuid "8ec2bff7-f395-4a20-86bb-af66d5e468be")
+		)
+		(pin "B32"
+			(uuid "42b75002-5cd0-490d-9454-20effec22191")
+		)
+		(pin "B57"
+			(uuid "60b05fee-2de8-4b31-9d3f-b09d9e778c07")
+		)
+		(pin "B18"
+			(uuid "44d73a05-2aa8-4b01-90c2-ea92d31c95d6")
+		)
+		(pin "B53"
+			(uuid "9c96edd5-d1f9-4d23-ab2d-f11a74f22bff")
+		)
+		(pin "B28"
+			(uuid "fa5ffe6e-fe1a-4e54-8748-138bc34f11c1")
+		)
+		(pin "B59"
+			(uuid "cf363e89-3775-43b8-8b09-7a13f68afda3")
+		)
+		(pin "B35"
+			(uuid "ed1d709b-c2c6-4632-9886-2823940e2eff")
+		)
+		(pin "B60"
+			(uuid "f06e4a78-2f9f-48c9-8cd1-7a0f039ff725")
+		)
+		(pin "B63"
+			(uuid "01ff0522-295d-4afc-aeb5-561cb894edff")
+		)
+		(pin "B45"
+			(uuid "21434ed5-6ae5-4324-bcd2-e6ca4cd80801")
+		)
+		(pin "B38"
+			(uuid "39b222c0-9633-48c5-b926-01c5a37a73ff")
+		)
+		(pin "B64"
+			(uuid "acd9e70d-1ae9-4a37-80c1-7eddb6b70175")
+		)
+		(pin "B65"
+			(uuid "1ff9d0f3-348a-4def-b4d2-1515d4bc4f6a")
+		)
+		(pin "B66"
+			(uuid "f2592ef7-63ff-46ce-a884-dff7fe06a2fb")
+		)
+		(pin "B20"
+			(uuid "3fa22e5f-5b54-4db8-bd52-ba16e854a8a0")
+		)
+		(pin "B22"
+			(uuid "59846c3f-81a4-48d2-a2a6-0d6f35b1ab90")
+		)
+		(pin "B40"
+			(uuid "4f8a45b1-dc0e-43c6-8994-d8ded3dcbaff")
+		)
+		(pin "B24"
+			(uuid "ed2af7ee-6b22-4445-98e6-4919a64045e5")
+		)
+		(pin "B41"
+			(uuid "42c9b3a3-5700-43e3-a49f-dad441adb114")
+		)
+		(pin "B51"
+			(uuid "3c03130f-a910-42a2-a0f3-a884b3ceb205")
+		)
+		(pin "B43"
+			(uuid "48e0cc3a-06eb-4289-950d-c7350f6eb819")
+		)
+		(pin "B55"
+			(uuid "8386a3b4-2e8b-4c16-9e7c-5c72147019ff")
+		)
+		(pin "B61"
+			(uuid "d6f47958-d332-4912-9884-3421ca24fb78")
+		)
+		(pin "B62"
+			(uuid "9ccbb6df-7f36-4469-82d0-902b0e08d3b4")
+		)
+		(pin "B67"
+			(uuid "96d35294-2dae-4705-8130-2dd2b3e8d727")
+		)
+		(pin "B68"
+			(uuid "5d74e3d5-9dfc-4dca-b7ee-36aa196f48fd")
+		)
+		(pin "B70"
+			(uuid "42bcd948-e1ac-4645-b5b0-5955f3192267")
+		)
+		(pin "B71"
+			(uuid "cd023949-8563-4682-907b-038de2babc29")
+		)
+		(pin "B72"
+			(uuid "70a4b771-2dfa-4639-b46e-74b0da6c8998")
+		)
+		(pin "B73"
+			(uuid "2784badf-87c1-41b9-83c2-a2a57e03884d")
+		)
+		(pin "B74"
+			(uuid "db5be482-413a-4a51-9c5c-007e786d98fb")
+		)
+		(pin "B75"
+			(uuid "13179fc7-0830-48f9-8a7c-e4c98acad313")
+		)
+		(pin "B76"
+			(uuid "2b3b2a73-6097-407d-b80b-6ffe253f43c1")
+		)
+		(pin "B77"
+			(uuid "2e023c96-558c-4fea-afdc-f195beb737b6")
+		)
+		(pin "B78"
+			(uuid "889d28df-1060-46e5-a6de-d001c1b1e983")
+		)
+		(pin "B79"
+			(uuid "96e7abef-c685-4a6a-b336-c18d320d6f54")
+		)
+		(pin "B80"
+			(uuid "cd933a3e-7072-4c57-a3bd-ad5b1fd01c12")
+		)
+		(pin "B81"
+			(uuid "7b5bae96-4903-4be1-a375-69fc2984a1cf")
+		)
+		(pin "B94"
+			(uuid "825e092b-f601-484f-82e4-6d411e1fec80")
+		)
+		(pin "B90"
+			(uuid "00c65bd1-6b72-4b7a-91ee-29eb72396dfe")
+		)
+		(pin "B93"
+			(uuid "93535c07-b36e-4a4e-bee8-7a09806d334a")
+		)
+		(pin "B91"
+			(uuid "c4215153-6500-4c2f-82f5-6d8841a3b007")
+		)
+		(pin "B84"
+			(uuid "182b6a7a-8917-4d3f-8d54-4e2e34e4179b")
+		)
+		(pin "B85"
+			(uuid "7010c30b-fd9f-4687-8351-40a9628f3824")
+		)
+		(pin "B89"
+			(uuid "7cfbc227-60d8-4f5f-9c4f-d097f72d5cd4")
+		)
+		(pin "B92"
+			(uuid "7310ffb6-4b4a-4c2f-9bed-f1085de98be1")
+		)
+		(pin "B86"
+			(uuid "da693f9d-63ca-4784-9366-20080b559861")
+		)
+		(pin "B88"
+			(uuid "88c19a36-1f09-43bd-8477-764993d900fb")
+		)
+		(pin "B82"
+			(uuid "373235e2-f558-4733-8004-0c5e18467c63")
+		)
+		(pin "B83"
+			(uuid "024f53d7-14a6-483c-9b94-d95c4ea0cb88")
+		)
+		(pin "B87"
+			(uuid "1472bd8b-b5e2-4ea7-8391-7f98b522f587")
+		)
+		(pin "A4"
+			(uuid "30ff25f1-657f-42a3-bfb5-c7bc982ef276")
+		)
+		(pin "A9"
+			(uuid "37c85a6d-5c93-49c5-91b6-b095056083ab")
+		)
+		(pin "A26"
+			(uuid "119746af-2742-417b-9f2e-9a8ccf7b8e9f")
+		)
+		(pin "A1"
+			(uuid "320e24ab-9c7c-47c3-983f-bf19cc656423")
+		)
+		(pin "A23"
+			(uuid "df8aeef6-bb93-45f2-9c4e-0462f99e1449")
+		)
+		(pin "A11"
+			(uuid "37866eaa-b63c-4acb-938d-b02c2e39ce4b")
+		)
+		(pin "A51"
+			(uuid "020692e5-a588-4a81-b81c-cb543c9a1622")
+		)
+		(pin "A2"
+			(uuid "2cd9c078-66c8-453c-a124-ef2239bbd125")
+		)
+		(pin "A30"
+			(uuid "9236925a-0ddb-4520-9606-2d9977f2ed3a")
+		)
+		(pin "A36"
+			(uuid "1dea7988-4055-4b98-84e7-06c699b67406")
+		)
+		(pin "A43"
+			(uuid "44c25bd1-22b9-46a3-b7a7-554b8ef61be2")
+		)
+		(pin "A21"
+			(uuid "65bc4208-22a9-4c08-9cfc-c0633fc0aa00")
+		)
+		(pin "A6"
+			(uuid "d9f7b612-0cdb-4f58-9570-e4f199fb4b1c")
+		)
+		(pin "A25"
+			(uuid "0fd20236-1fde-49d6-b2a4-f1650509fb9e")
+		)
+		(pin "A32"
+			(uuid "8320050d-26af-421e-afb1-630ddfbc580b")
+		)
+		(pin "A12"
+			(uuid "cf30c0c7-9e79-45ab-a619-97be90204dbf")
+		)
+		(pin "A44"
+			(uuid "440cbca9-cf53-4467-84b0-09b237a6fbab")
+		)
+		(pin "A39"
+			(uuid "9e34d07c-0468-4c9c-9883-ad77701dd990")
+		)
+		(pin "A10"
+			(uuid "0cb38a56-f2c0-4893-83a0-448e990f00b8")
+		)
+		(pin "A8"
+			(uuid "fa8951d5-f9a8-4628-9d9f-0a8664da6d24")
+		)
+		(pin "A45"
+			(uuid "f58cd1ce-e5b9-4b76-aa10-8a263ab12642")
+		)
+		(pin "A49"
+			(uuid "9bf73245-2ea4-4d64-91ce-078726f64b8b")
+		)
+		(pin "A50"
+			(uuid "77c7f80f-49d6-480a-a99b-bd57568d69f3")
+		)
+		(pin "A19"
+			(uuid "ac1c30ba-176c-4249-af67-61210e7492c4")
+		)
+		(pin "A15"
+			(uuid "900517d1-e873-442e-ac1a-ac12a9da958b")
+		)
+		(pin "A24"
+			(uuid "2ab5f280-948f-4a1b-b845-c9b50d57ef20")
+		)
+		(pin "A37"
+			(uuid "5dd16e17-f574-41e3-8280-7b7a5248994f")
+		)
+		(pin "A20"
+			(uuid "2540889a-9dd7-44c3-80a6-fe1c93212c4c")
+		)
+		(pin "A42"
+			(uuid "aaa231a2-ed86-4ee1-8670-6de29ae594fb")
+		)
+		(pin "A22"
+			(uuid "d4efe953-edfb-4513-92e5-89c884d1ca44")
+		)
+		(pin "A27"
+			(uuid "2791b2c3-91d7-4aa9-95b8-b40a037ea1de")
+		)
+		(pin "A3"
+			(uuid "f10c177d-339a-4a26-a207-89a6ee34c73e")
+		)
+		(pin "A7"
+			(uuid "7321b472-6d92-432e-a2c2-b064b533097a")
+		)
+		(pin "A31"
+			(uuid "1851adda-9920-4e74-94e3-8c60a4cda13f")
+		)
+		(pin "A33"
+			(uuid "12fee6da-34db-4aec-9e21-cf5cec2da13b")
+		)
+		(pin "A5"
+			(uuid "df2cbcb5-2809-42ad-b07b-cd46ab0d33e4")
+		)
+		(pin "A34"
+			(uuid "8cb46c84-2133-412b-bd3d-bde6e5d09b16")
+		)
+		(pin "A40"
+			(uuid "5517e98b-be12-4bb6-8004-be0259343b3c")
+		)
+		(pin "A46"
+			(uuid "8640feb8-3b59-4d45-819f-ee29b36575b0")
+		)
+		(pin "A48"
+			(uuid "cf8acee6-40d0-47e9-810d-0ccee359b19a")
+		)
+		(pin "A28"
+			(uuid "5acfa4a5-f3aa-43c4-b382-77d092887605")
+		)
+		(pin "A52"
+			(uuid "8fbca97f-f610-4b3e-9425-7c8d03d19ddb")
+		)
+		(pin "A13"
+			(uuid "939d2ec8-85ed-4d58-b795-3c6ba310d53f")
+		)
+		(pin "A18"
+			(uuid "9604874c-b2ff-4026-873d-7660644408dc")
+		)
+		(pin "A41"
+			(uuid "ad734781-a511-485d-9b9f-89ffb3ba541d")
+		)
+		(pin "A17"
+			(uuid "33ea4e30-df67-4e3d-95c4-19e33d4247b1")
+		)
+		(pin "A54"
+			(uuid "1b809160-ad79-4ded-b647-8fc6feabf3b9")
+		)
+		(pin "A55"
+			(uuid "7fef9b99-dc3f-41f6-b9f3-363e0df1232c")
+		)
+		(pin "A14"
+			(uuid "166e2e30-2966-4003-908d-03d3ac7bcd3e")
+		)
+		(pin "A16"
+			(uuid "fd1cbe4a-0a57-4056-8aaf-c6731e4dfb4b")
+		)
+		(pin "A29"
+			(uuid "e05c0a47-170e-439c-a9f2-9d6329cca9cf")
+		)
+		(pin "A38"
+			(uuid "443c0f3c-8d32-45c0-8af1-6ed95f4824f0")
+		)
+		(pin "A35"
+			(uuid "f26da6d2-8779-4216-b5e5-da352b06ddcf")
+		)
+		(pin "A47"
+			(uuid "1e4af347-b21c-45c3-8fbd-7101b70c64cd")
+		)
+		(pin "A53"
+			(uuid "29d2ff35-4616-4a14-9d30-bec51a300090")
+		)
+		(pin "A56"
+			(uuid "e0ed7cb7-2518-4aeb-aeb6-d20460c2fb57")
+		)
+		(pin "A57"
+			(uuid "8003a325-3a6e-4a24-b366-49743d063df6")
+		)
+		(pin "A58"
+			(uuid "42629903-c778-48a0-a016-d5ca772c44b6")
+		)
+		(pin "A59"
+			(uuid "bb2a42c1-517e-4672-8931-d5ecf3400561")
+		)
+		(pin "A60"
+			(uuid "03f27101-8007-4317-b99a-58fff5b200fe")
+		)
+		(pin "B1"
+			(uuid "e53195cd-665b-4541-ae2e-15ef6891109a")
+		)
+		(pin "B2"
+			(uuid "b7934044-09e5-44e3-9acc-1e044990286d")
+		)
+		(pin "B3"
+			(uuid "c71cc41f-1c51-44c4-9e6d-b1f4acd70868")
+		)
+		(pin "B4"
+			(uuid "f0bb3b65-0b3e-4219-a156-ddcc88e6dbb7")
+		)
+		(pin "B5"
+			(uuid "58191be1-5376-4f74-85d5-98b3b75896fe")
+		)
+		(pin "B14"
+			(uuid "1dd3d363-e84e-469c-9df2-782ef9d57a8b")
+		)
+		(pin "B15"
+			(uuid "2dd19f7e-ff4e-4ed2-b466-3f47a5125042")
+		)
+		(pin "B11"
+			(uuid "6761a31d-332f-4e01-9dab-05d94b5e2fa7")
+		)
+		(pin "B7"
+			(uuid "d34e08d9-06c8-48d8-9631-5755c08a8c9a")
+		)
+		(pin "B6"
+			(uuid "b6a2a717-0da6-46b9-9336-0d09665a2258")
+		)
+		(pin "B8"
+			(uuid "6afdda0b-ef20-4f72-ab0d-058d2b3e1b62")
+		)
+		(pin "B9"
+			(uuid "e71ab432-52c5-4dc5-9fde-f348c3475709")
+		)
+		(pin "B10"
+			(uuid "c027e461-5ff2-4aa7-94ca-7478e67e6527")
+		)
+		(pin "B12"
+			(uuid "f9783ecf-8911-40b1-b4e9-9c849599de07")
+		)
+		(pin "B13"
+			(uuid "99620b0c-95db-49c8-8e02-ac9858c14254")
+		)
+		(instances
+			(project "me7.9.10_Bosch_ME7.9.10_Pinout"
+				(path "/2c5a9f69-cc62-4184-aa02-5ab7e8ae63e7"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
